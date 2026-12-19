@@ -1,0 +1,2191 @@
+{
+  "v20_checkpoint": "artifacts/alphavision_crnn.pt",
+  "v21_checkpoint": "artifacts/alphavision_crnn_v21.pt",
+  "real_benchmarks": {
+    "iam_test_words": {
+      "v20": {
+        "metrics": {
+          "total_samples": 1200,
+          "cer": 0.1911,
+          "ser": 0.4458,
+          "seq_accuracy": 0.5542,
+          "case_insensitive_cer": 0.1846,
+          "coverage": 0.6758,
+          "selective_seq_accuracy": 0.7127,
+          "char_ece": 0.0091,
+          "seq_ece": 0.0537
+        },
+        "confusions": {
+          "O": {
+            "total": 6,
+            "correct": 2,
+            "accuracy": 0.3333,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "o": 4
+            }
+          },
+          "D": {
+            "total": 4,
+            "correct": 3,
+            "accuracy": 0.75,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "P": 1
+            }
+          },
+          "r": {
+            "total": 323,
+            "correct": 212,
+            "accuracy": 0.6563,
+            "deletions": 32,
+            "deletion_rate": 0.0991,
+            "top_confusions": {
+              "<DEL>": 32,
+              "s": 15,
+              "n": 10,
+              "v": 10,
+              "u": 6,
+              "t": 5
+            }
+          },
+          "h": {
+            "total": 289,
+            "correct": 255,
+            "accuracy": 0.8824,
+            "deletions": 12,
+            "deletion_rate": 0.0415,
+            "top_confusions": {
+              "<DEL>": 12,
+              "k": 5,
+              "n": 4,
+              "l": 3,
+              "i": 2,
+              "a": 2
+            }
+          },
+          "t": {
+            "total": 496,
+            "correct": 435,
+            "accuracy": 0.877,
+            "deletions": 18,
+            "deletion_rate": 0.0363,
+            "top_confusions": {
+              "<DEL>": 18,
+              "l": 13,
+              "h": 7,
+              "r": 4,
+              "f": 3,
+              "e": 2
+            }
+          },
+          "O_as_D": 0,
+          "D_as_O": 0,
+          "r_as_h": 4,
+          "h_as_r": 1,
+          "t_as_l": 13,
+          "t_as_T": 2
+        }
+      },
+      "v21": {
+        "metrics": {
+          "total_samples": 1200,
+          "cer": 0.1882,
+          "ser": 0.45,
+          "seq_accuracy": 0.55,
+          "case_insensitive_cer": 0.183,
+          "coverage": 0.66,
+          "selective_seq_accuracy": 0.7336,
+          "char_ece": 0.0166,
+          "seq_ece": 0.0723
+        },
+        "confusions": {
+          "O": {
+            "total": 6,
+            "correct": 4,
+            "accuracy": 0.6667,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "o": 2
+            }
+          },
+          "D": {
+            "total": 4,
+            "correct": 3,
+            "accuracy": 0.75,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "P": 1
+            }
+          },
+          "r": {
+            "total": 323,
+            "correct": 211,
+            "accuracy": 0.6533,
+            "deletions": 35,
+            "deletion_rate": 0.1084,
+            "top_confusions": {
+              "<DEL>": 35,
+              "s": 16,
+              "n": 9,
+              "v": 7,
+              "u": 7,
+              "o": 6
+            }
+          },
+          "h": {
+            "total": 289,
+            "correct": 261,
+            "accuracy": 0.9031,
+            "deletions": 6,
+            "deletion_rate": 0.0208,
+            "top_confusions": {
+              "<DEL>": 6,
+              "n": 5,
+              "l": 4,
+              "k": 4,
+              "u": 2,
+              "H": 2
+            }
+          },
+          "t": {
+            "total": 496,
+            "correct": 428,
+            "accuracy": 0.8629,
+            "deletions": 22,
+            "deletion_rate": 0.0444,
+            "top_confusions": {
+              "<DEL>": 22,
+              "l": 15,
+              "h": 6,
+              "d": 5,
+              "r": 3,
+              "b": 3
+            }
+          },
+          "O_as_D": 0,
+          "D_as_O": 0,
+          "r_as_h": 1,
+          "h_as_r": 1,
+          "t_as_l": 15,
+          "t_as_T": 2
+        }
+      }
+    },
+    "gnhk_test_words": {
+      "v20": {
+        "metrics": {
+          "total_samples": 1200,
+          "cer": 0.4319,
+          "ser": 0.735,
+          "seq_accuracy": 0.265,
+          "case_insensitive_cer": 0.4121,
+          "coverage": 0.3658,
+          "selective_seq_accuracy": 0.5558,
+          "char_ece": 0.0262,
+          "seq_ece": 0.0189
+        },
+        "confusions": {
+          "O": {
+            "total": 21,
+            "correct": 6,
+            "accuracy": 0.2857,
+            "deletions": 4,
+            "deletion_rate": 0.1905,
+            "top_confusions": {
+              "o": 5,
+              "<DEL>": 4,
+              "D": 3,
+              "a": 1,
+              "e": 1,
+              "c": 1
+            }
+          },
+          "D": {
+            "total": 21,
+            "correct": 12,
+            "accuracy": 0.5714,
+            "deletions": 4,
+            "deletion_rate": 0.1905,
+            "top_confusions": {
+              "<DEL>": 4,
+              "s": 2,
+              "B": 1,
+              "J": 1,
+              "U": 1
+            }
+          },
+          "r": {
+            "total": 346,
+            "correct": 192,
+            "accuracy": 0.5549,
+            "deletions": 88,
+            "deletion_rate": 0.2543,
+            "top_confusions": {
+              "<DEL>": 88,
+              "t": 16,
+              "i": 8,
+              "s": 7,
+              "n": 5,
+              "a": 5
+            }
+          },
+          "h": {
+            "total": 216,
+            "correct": 123,
+            "accuracy": 0.5694,
+            "deletions": 48,
+            "deletion_rate": 0.2222,
+            "top_confusions": {
+              "<DEL>": 48,
+              "n": 20,
+              "t": 5,
+              "b": 4,
+              "i": 3,
+              "z": 3
+            }
+          },
+          "t": {
+            "total": 487,
+            "correct": 377,
+            "accuracy": 0.7741,
+            "deletions": 45,
+            "deletion_rate": 0.0924,
+            "top_confusions": {
+              "<DEL>": 45,
+              "z": 11,
+              "s": 10,
+              "f": 7,
+              "d": 4,
+              "r": 4
+            }
+          },
+          "O_as_D": 3,
+          "D_as_O": 0,
+          "r_as_h": 2,
+          "h_as_r": 2,
+          "t_as_l": 3,
+          "t_as_T": 0
+        }
+      },
+      "v21": {
+        "metrics": {
+          "total_samples": 1200,
+          "cer": 0.4236,
+          "ser": 0.7225,
+          "seq_accuracy": 0.2775,
+          "case_insensitive_cer": 0.4038,
+          "coverage": 0.375,
+          "selective_seq_accuracy": 0.5511,
+          "char_ece": 0.0487,
+          "seq_ece": 0.0336
+        },
+        "confusions": {
+          "O": {
+            "total": 21,
+            "correct": 6,
+            "accuracy": 0.2857,
+            "deletions": 5,
+            "deletion_rate": 0.2381,
+            "top_confusions": {
+              "o": 9,
+              "<DEL>": 5,
+              "D": 1
+            }
+          },
+          "D": {
+            "total": 21,
+            "correct": 12,
+            "accuracy": 0.5714,
+            "deletions": 4,
+            "deletion_rate": 0.1905,
+            "top_confusions": {
+              "<DEL>": 4,
+              "J": 2,
+              "s": 1,
+              "o": 1,
+              "B": 1
+            }
+          },
+          "r": {
+            "total": 346,
+            "correct": 182,
+            "accuracy": 0.526,
+            "deletions": 91,
+            "deletion_rate": 0.263,
+            "top_confusions": {
+              "<DEL>": 91,
+              "s": 18,
+              "i": 11,
+              "t": 11,
+              "n": 5,
+              "p": 5
+            }
+          },
+          "h": {
+            "total": 216,
+            "correct": 139,
+            "accuracy": 0.6435,
+            "deletions": 49,
+            "deletion_rate": 0.2269,
+            "top_confusions": {
+              "<DEL>": 49,
+              "n": 16,
+              "t": 4,
+              "w": 1,
+              "b": 1,
+              "o": 1
+            }
+          },
+          "t": {
+            "total": 487,
+            "correct": 382,
+            "accuracy": 0.7844,
+            "deletions": 56,
+            "deletion_rate": 0.115,
+            "top_confusions": {
+              "<DEL>": 56,
+              "s": 15,
+              "f": 5,
+              "d": 3,
+              "E": 2,
+              "o": 2
+            }
+          },
+          "O_as_D": 1,
+          "D_as_O": 0,
+          "r_as_h": 0,
+          "h_as_r": 1,
+          "t_as_l": 1,
+          "t_as_T": 1
+        }
+      }
+    },
+    "gnhk_test_phrases": {
+      "v20": {
+        "metrics": {
+          "total_samples": 1200,
+          "cer": 0.4854,
+          "ser": 0.905,
+          "seq_accuracy": 0.095,
+          "case_insensitive_cer": 0.4722,
+          "coverage": 0.2442,
+          "selective_seq_accuracy": 0.3106,
+          "char_ece": 0.0407,
+          "seq_ece": 0.1012
+        },
+        "confusions": {
+          "O": {
+            "total": 21,
+            "correct": 5,
+            "accuracy": 0.2381,
+            "deletions": 9,
+            "deletion_rate": 0.4286,
+            "top_confusions": {
+              "<DEL>": 9,
+              "o": 4,
+              "D": 1,
+              "e": 1,
+              "C": 1
+            }
+          },
+          "D": {
+            "total": 25,
+            "correct": 10,
+            "accuracy": 0.4,
+            "deletions": 3,
+            "deletion_rate": 0.12,
+            "top_confusions": {
+              "s": 3,
+              "o": 3,
+              "<DEL>": 3,
+              "J": 3,
+              "f": 1,
+              "O": 1
+            }
+          },
+          "r": {
+            "total": 637,
+            "correct": 289,
+            "accuracy": 0.4537,
+            "deletions": 240,
+            "deletion_rate": 0.3768,
+            "top_confusions": {
+              "<DEL>": 240,
+              "t": 20,
+              "n": 11,
+              "i": 11,
+              "a": 10,
+              "e": 10
+            }
+          },
+          "h": {
+            "total": 429,
+            "correct": 214,
+            "accuracy": 0.4988,
+            "deletions": 145,
+            "deletion_rate": 0.338,
+            "top_confusions": {
+              "<DEL>": 145,
+              "n": 30,
+              "i": 6,
+              "u": 5,
+              "l": 5,
+              "t": 4
+            }
+          },
+          "t": {
+            "total": 939,
+            "correct": 671,
+            "accuracy": 0.7146,
+            "deletions": 151,
+            "deletion_rate": 0.1608,
+            "top_confusions": {
+              "<DEL>": 151,
+              "s": 16,
+              "f": 12,
+              "z": 12,
+              "o": 9,
+              "d": 8
+            }
+          },
+          "O_as_D": 1,
+          "D_as_O": 1,
+          "r_as_h": 3,
+          "h_as_r": 0,
+          "t_as_l": 6,
+          "t_as_T": 1
+        }
+      },
+      "v21": {
+        "metrics": {
+          "total_samples": 1200,
+          "cer": 0.4854,
+          "ser": 0.9,
+          "seq_accuracy": 0.1,
+          "case_insensitive_cer": 0.4721,
+          "coverage": 0.2575,
+          "selective_seq_accuracy": 0.3333,
+          "char_ece": 0.0468,
+          "seq_ece": 0.0903
+        },
+        "confusions": {
+          "O": {
+            "total": 21,
+            "correct": 2,
+            "accuracy": 0.0952,
+            "deletions": 9,
+            "deletion_rate": 0.4286,
+            "top_confusions": {
+              "<DEL>": 9,
+              "o": 8,
+              "D": 1,
+              "b": 1
+            }
+          },
+          "D": {
+            "total": 25,
+            "correct": 11,
+            "accuracy": 0.44,
+            "deletions": 4,
+            "deletion_rate": 0.16,
+            "top_confusions": {
+              "o": 6,
+              "<DEL>": 4,
+              "J": 2,
+              "b": 1,
+              "t": 1
+            }
+          },
+          "r": {
+            "total": 637,
+            "correct": 278,
+            "accuracy": 0.4364,
+            "deletions": 243,
+            "deletion_rate": 0.3815,
+            "top_confusions": {
+              "<DEL>": 243,
+              "t": 23,
+              "s": 19,
+              "o": 10,
+              "i": 9,
+              "n": 8
+            }
+          },
+          "h": {
+            "total": 429,
+            "correct": 231,
+            "accuracy": 0.5385,
+            "deletions": 140,
+            "deletion_rate": 0.3263,
+            "top_confusions": {
+              "<DEL>": 140,
+              "n": 28,
+              "t": 6,
+              "b": 5,
+              "e": 4,
+              "l": 4
+            }
+          },
+          "t": {
+            "total": 939,
+            "correct": 658,
+            "accuracy": 0.7007,
+            "deletions": 162,
+            "deletion_rate": 0.1725,
+            "top_confusions": {
+              "<DEL>": 162,
+              "s": 27,
+              "f": 11,
+              "o": 10,
+              "r": 9,
+              "d": 8
+            }
+          },
+          "O_as_D": 1,
+          "D_as_O": 0,
+          "r_as_h": 2,
+          "h_as_r": 1,
+          "t_as_l": 7,
+          "t_as_T": 2
+        }
+      }
+    },
+    "iam_rwth_lines": {
+      "v20": {
+        "metrics": {
+          "total_samples": 80,
+          "cer": 0.2357,
+          "ser": 0.9625,
+          "seq_accuracy": 0.0375,
+          "case_insensitive_cer": 0.2327,
+          "coverage": 0.1375,
+          "selective_seq_accuracy": 0.0909,
+          "char_ece": 0.0507,
+          "seq_ece": 0.2462
+        },
+        "confusions": {
+          "O": {
+            "total": 1,
+            "correct": 0,
+            "accuracy": 0.0,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "b": 1
+            }
+          },
+          "D": {
+            "total": 3,
+            "correct": 2,
+            "accuracy": 0.6667,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "J": 1
+            }
+          },
+          "r": {
+            "total": 107,
+            "correct": 63,
+            "accuracy": 0.5888,
+            "deletions": 25,
+            "deletion_rate": 0.2336,
+            "top_confusions": {
+              "<DEL>": 25,
+              "n": 6,
+              "s": 3,
+              "l": 2,
+              "a": 2,
+              "t": 1
+            }
+          },
+          "h": {
+            "total": 120,
+            "correct": 82,
+            "accuracy": 0.6833,
+            "deletions": 12,
+            "deletion_rate": 0.1,
+            "top_confusions": {
+              "<DEL>": 12,
+              "l": 10,
+              "t": 5,
+              "d": 2,
+              "i": 2,
+              "u": 2
+            }
+          },
+          "t": {
+            "total": 180,
+            "correct": 138,
+            "accuracy": 0.7667,
+            "deletions": 14,
+            "deletion_rate": 0.0778,
+            "top_confusions": {
+              "<DEL>": 14,
+              "l": 9,
+              "k": 4,
+              "d": 3,
+              "c": 3,
+              "f": 2
+            }
+          },
+          "O_as_D": 0,
+          "D_as_O": 0,
+          "r_as_h": 0,
+          "h_as_r": 1,
+          "t_as_l": 9,
+          "t_as_T": 0
+        }
+      },
+      "v21": {
+        "metrics": {
+          "total_samples": 80,
+          "cer": 0.215,
+          "ser": 0.9625,
+          "seq_accuracy": 0.0375,
+          "case_insensitive_cer": 0.2119,
+          "coverage": 0.1125,
+          "selective_seq_accuracy": 0.2222,
+          "char_ece": 0.0405,
+          "seq_ece": 0.2275
+        },
+        "confusions": {
+          "O": {
+            "total": 1,
+            "correct": 0,
+            "accuracy": 0.0,
+            "deletions": 1,
+            "deletion_rate": 1.0,
+            "top_confusions": {
+              "<DEL>": 1
+            }
+          },
+          "D": {
+            "total": 3,
+            "correct": 2,
+            "accuracy": 0.6667,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "d": 1
+            }
+          },
+          "r": {
+            "total": 107,
+            "correct": 67,
+            "accuracy": 0.6262,
+            "deletions": 22,
+            "deletion_rate": 0.2056,
+            "top_confusions": {
+              "<DEL>": 22,
+              "n": 6,
+              "s": 4,
+              "i": 2,
+              "t": 1,
+              "x": 1
+            }
+          },
+          "h": {
+            "total": 120,
+            "correct": 91,
+            "accuracy": 0.7583,
+            "deletions": 7,
+            "deletion_rate": 0.0583,
+            "top_confusions": {
+              "<DEL>": 7,
+              "t": 7,
+              "l": 5,
+              "s": 2,
+              "e": 2,
+              "b": 2
+            }
+          },
+          "t": {
+            "total": 180,
+            "correct": 150,
+            "accuracy": 0.8333,
+            "deletions": 7,
+            "deletion_rate": 0.0389,
+            "top_confusions": {
+              "l": 7,
+              "<DEL>": 7,
+              "d": 4,
+              "s": 2,
+              "h": 2,
+              "x": 2
+            }
+          },
+          "O_as_D": 0,
+          "D_as_O": 0,
+          "r_as_h": 1,
+          "h_as_r": 0,
+          "t_as_l": 7,
+          "t_as_T": 0
+        }
+      }
+    }
+  },
+  "real_aggregate_metrics": {
+    "v20": {
+      "total_samples": 3680,
+      "cer": 0.3884,
+      "seq_accuracy": 0.2989,
+      "case_insensitive_cer": 0.376
+    },
+    "v21": {
+      "total_samples": 3680,
+      "cer": 0.384,
+      "seq_accuracy": 0.3033,
+      "case_insensitive_cer": 0.3719
+    }
+  },
+  "real_aggregate_confusions": {
+    "v20": {
+      "O": {
+        "total": 49,
+        "correct": 13,
+        "accuracy": 0.2653,
+        "deletions": 13,
+        "deletion_rate": 0.2653,
+        "top_confusions": {
+          "o": 13,
+          "<DEL>": 13,
+          "D": 4,
+          "e": 2,
+          "a": 1,
+          "c": 1
+        }
+      },
+      "D": {
+        "total": 53,
+        "correct": 27,
+        "accuracy": 0.5094,
+        "deletions": 7,
+        "deletion_rate": 0.1321,
+        "top_confusions": {
+          "<DEL>": 7,
+          "s": 5,
+          "J": 5,
+          "o": 3,
+          "P": 1,
+          "B": 1
+        }
+      },
+      "r": {
+        "total": 1413,
+        "correct": 756,
+        "accuracy": 0.535,
+        "deletions": 385,
+        "deletion_rate": 0.2725,
+        "top_confusions": {
+          "<DEL>": 385,
+          "t": 42,
+          "s": 34,
+          "n": 32,
+          "i": 24,
+          "a": 21
+        }
+      },
+      "h": {
+        "total": 1054,
+        "correct": 674,
+        "accuracy": 0.6395,
+        "deletions": 217,
+        "deletion_rate": 0.2059,
+        "top_confusions": {
+          "<DEL>": 217,
+          "n": 54,
+          "l": 18,
+          "t": 15,
+          "i": 13,
+          "b": 10
+        }
+      },
+      "t": {
+        "total": 2102,
+        "correct": 1621,
+        "accuracy": 0.7712,
+        "deletions": 228,
+        "deletion_rate": 0.1085,
+        "top_confusions": {
+          "<DEL>": 228,
+          "l": 31,
+          "s": 27,
+          "f": 24,
+          "z": 23,
+          "d": 17
+        }
+      },
+      "O_as_D": 4,
+      "D_as_O": 1,
+      "r_as_h": 9,
+      "h_as_r": 4,
+      "t_as_l": 31,
+      "t_as_T": 3
+    },
+    "v21": {
+      "O": {
+        "total": 49,
+        "correct": 12,
+        "accuracy": 0.2449,
+        "deletions": 15,
+        "deletion_rate": 0.3061,
+        "top_confusions": {
+          "o": 19,
+          "<DEL>": 15,
+          "D": 2,
+          "b": 1
+        }
+      },
+      "D": {
+        "total": 53,
+        "correct": 28,
+        "accuracy": 0.5283,
+        "deletions": 8,
+        "deletion_rate": 0.1509,
+        "top_confusions": {
+          "<DEL>": 8,
+          "o": 7,
+          "J": 4,
+          "P": 1,
+          "s": 1,
+          "B": 1
+        }
+      },
+      "r": {
+        "total": 1413,
+        "correct": 738,
+        "accuracy": 0.5223,
+        "deletions": 391,
+        "deletion_rate": 0.2767,
+        "top_confusions": {
+          "<DEL>": 391,
+          "s": 57,
+          "t": 40,
+          "n": 28,
+          "i": 25,
+          "o": 20
+        }
+      },
+      "h": {
+        "total": 1054,
+        "correct": 722,
+        "accuracy": 0.685,
+        "deletions": 202,
+        "deletion_rate": 0.1917,
+        "top_confusions": {
+          "<DEL>": 202,
+          "n": 50,
+          "t": 17,
+          "l": 13,
+          "e": 8,
+          "b": 8
+        }
+      },
+      "t": {
+        "total": 2102,
+        "correct": 1618,
+        "accuracy": 0.7697,
+        "deletions": 247,
+        "deletion_rate": 0.1175,
+        "top_confusions": {
+          "<DEL>": 247,
+          "s": 45,
+          "l": 30,
+          "d": 20,
+          "f": 19,
+          "r": 14
+        }
+      },
+      "O_as_D": 2,
+      "D_as_O": 0,
+      "r_as_h": 4,
+      "h_as_r": 3,
+      "t_as_l": 30,
+      "t_as_T": 5
+    }
+  },
+  "synthetic_benchmarks": {
+    "emnist_random_raw": {
+      "v20": {
+        "metrics": {
+          "total_samples": 360,
+          "cer": 0.1429,
+          "ser": 0.55,
+          "seq_accuracy": 0.45,
+          "case_insensitive_cer": 0.0902,
+          "coverage": 0.8333,
+          "selective_seq_accuracy": 0.5067,
+          "char_ece": 0.0194,
+          "seq_ece": 0.0656
+        },
+        "confusions": {
+          "O": {
+            "total": 44,
+            "correct": 37,
+            "accuracy": 0.8409,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "o": 3,
+              "D": 2,
+              "M": 1,
+              "C": 1
+            }
+          },
+          "D": {
+            "total": 49,
+            "correct": 42,
+            "accuracy": 0.8571,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "O": 5,
+              "n": 1,
+              "Q": 1
+            }
+          },
+          "r": {
+            "total": 49,
+            "correct": 47,
+            "accuracy": 0.9592,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "x": 1,
+              "R": 1
+            }
+          },
+          "h": {
+            "total": 53,
+            "correct": 48,
+            "accuracy": 0.9057,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "H": 2,
+              "A": 1,
+              "L": 1,
+              "n": 1
+            }
+          },
+          "t": {
+            "total": 44,
+            "correct": 39,
+            "accuracy": 0.8864,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "T": 3,
+              "Y": 1,
+              "f": 1
+            }
+          },
+          "O_as_D": 2,
+          "D_as_O": 5,
+          "r_as_h": 0,
+          "h_as_r": 0,
+          "t_as_l": 0,
+          "t_as_T": 3
+        }
+      },
+      "v21": {
+        "metrics": {
+          "total_samples": 360,
+          "cer": 0.1481,
+          "ser": 0.5333,
+          "seq_accuracy": 0.4667,
+          "case_insensitive_cer": 0.0871,
+          "coverage": 0.8389,
+          "selective_seq_accuracy": 0.5397,
+          "char_ece": 0.0227,
+          "seq_ece": 0.0644
+        },
+        "confusions": {
+          "O": {
+            "total": 44,
+            "correct": 33,
+            "accuracy": 0.75,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "o": 9,
+              "M": 1,
+              "c": 1
+            }
+          },
+          "D": {
+            "total": 49,
+            "correct": 42,
+            "accuracy": 0.8571,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "O": 4,
+              "o": 1,
+              "n": 1,
+              "l": 1
+            }
+          },
+          "r": {
+            "total": 49,
+            "correct": 45,
+            "accuracy": 0.9184,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "R": 2,
+              "n": 1,
+              "T": 1
+            }
+          },
+          "h": {
+            "total": 53,
+            "correct": 48,
+            "accuracy": 0.9057,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "H": 2,
+              "d": 1,
+              "n": 1,
+              "L": 1
+            }
+          },
+          "t": {
+            "total": 44,
+            "correct": 39,
+            "accuracy": 0.8864,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "T": 2,
+              "Y": 2,
+              "r": 1
+            }
+          },
+          "O_as_D": 0,
+          "D_as_O": 4,
+          "r_as_h": 0,
+          "h_as_r": 0,
+          "t_as_l": 0,
+          "t_as_T": 2
+        }
+      }
+    },
+    "unseen_fonts_raw": {
+      "v20": {
+        "metrics": {
+          "total_samples": 300,
+          "cer": 0.1171,
+          "ser": 0.4133,
+          "seq_accuracy": 0.5867,
+          "case_insensitive_cer": 0.115,
+          "coverage": 0.72,
+          "selective_seq_accuracy": 0.7731,
+          "char_ece": 0.0261,
+          "seq_ece": 0.0873
+        },
+        "confusions": {
+          "O": {
+            "total": 34,
+            "correct": 34,
+            "accuracy": 1.0,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {}
+          },
+          "D": {
+            "total": 32,
+            "correct": 32,
+            "accuracy": 1.0,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {}
+          },
+          "r": {
+            "total": 34,
+            "correct": 27,
+            "accuracy": 0.7941,
+            "deletions": 1,
+            "deletion_rate": 0.0294,
+            "top_confusions": {
+              "n": 3,
+              "p": 2,
+              "<DEL>": 1,
+              "s": 1
+            }
+          },
+          "h": {
+            "total": 42,
+            "correct": 40,
+            "accuracy": 0.9524,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "b": 1,
+              "t": 1
+            }
+          },
+          "t": {
+            "total": 30,
+            "correct": 24,
+            "accuracy": 0.8,
+            "deletions": 2,
+            "deletion_rate": 0.0667,
+            "top_confusions": {
+              "f": 3,
+              "<DEL>": 2,
+              "H": 1
+            }
+          },
+          "O_as_D": 0,
+          "D_as_O": 0,
+          "r_as_h": 0,
+          "h_as_r": 0,
+          "t_as_l": 0,
+          "t_as_T": 0
+        }
+      },
+      "v21": {
+        "metrics": {
+          "total_samples": 300,
+          "cer": 0.1264,
+          "ser": 0.4167,
+          "seq_accuracy": 0.5833,
+          "case_insensitive_cer": 0.1202,
+          "coverage": 0.7333,
+          "selective_seq_accuracy": 0.7318,
+          "char_ece": 0.0157,
+          "seq_ece": 0.0674
+        },
+        "confusions": {
+          "O": {
+            "total": 34,
+            "correct": 34,
+            "accuracy": 1.0,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {}
+          },
+          "D": {
+            "total": 32,
+            "correct": 31,
+            "accuracy": 0.9688,
+            "deletions": 1,
+            "deletion_rate": 0.0312,
+            "top_confusions": {
+              "<DEL>": 1
+            }
+          },
+          "r": {
+            "total": 34,
+            "correct": 31,
+            "accuracy": 0.9118,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "n": 2,
+              "y": 1
+            }
+          },
+          "h": {
+            "total": 42,
+            "correct": 41,
+            "accuracy": 0.9762,
+            "deletions": 0,
+            "deletion_rate": 0.0,
+            "top_confusions": {
+              "b": 1
+            }
+          },
+          "t": {
+            "total": 30,
+            "correct": 26,
+            "accuracy": 0.8667,
+            "deletions": 1,
+            "deletion_rate": 0.0333,
+            "top_confusions": {
+              "f": 1,
+              "F": 1,
+              "l": 1,
+              "<DEL>": 1
+            }
+          },
+          "O_as_D": 0,
+          "D_as_O": 0,
+          "r_as_h": 0,
+          "h_as_r": 0,
+          "t_as_l": 1,
+          "t_as_T": 0
+        }
+      }
+    }
+  },
+  "synthetic_aggregate_metrics": {
+    "v20": {
+      "total_samples": 660,
+      "cer": 0.1311,
+      "seq_accuracy": 0.5121,
+      "case_insensitive_cer": 0.1015
+    },
+    "v21": {
+      "total_samples": 660,
+      "cer": 0.1381,
+      "seq_accuracy": 0.5197,
+      "case_insensitive_cer": 0.1022
+    }
+  },
+  "synthetic_aggregate_confusions": {
+    "v20": {
+      "O": {
+        "total": 78,
+        "correct": 71,
+        "accuracy": 0.9103,
+        "deletions": 0,
+        "deletion_rate": 0.0,
+        "top_confusions": {
+          "o": 3,
+          "D": 2,
+          "M": 1,
+          "C": 1
+        }
+      },
+      "D": {
+        "total": 81,
+        "correct": 74,
+        "accuracy": 0.9136,
+        "deletions": 0,
+        "deletion_rate": 0.0,
+        "top_confusions": {
+          "O": 5,
+          "n": 1,
+          "Q": 1
+        }
+      },
+      "r": {
+        "total": 83,
+        "correct": 74,
+        "accuracy": 0.8916,
+        "deletions": 1,
+        "deletion_rate": 0.012,
+        "top_confusions": {
+          "n": 3,
+          "p": 2,
+          "x": 1,
+          "R": 1,
+          "<DEL>": 1,
+          "s": 1
+        }
+      },
+      "h": {
+        "total": 95,
+        "correct": 88,
+        "accuracy": 0.9263,
+        "deletions": 0,
+        "deletion_rate": 0.0,
+        "top_confusions": {
+          "H": 2,
+          "A": 1,
+          "L": 1,
+          "n": 1,
+          "b": 1,
+          "t": 1
+        }
+      },
+      "t": {
+        "total": 74,
+        "correct": 63,
+        "accuracy": 0.8514,
+        "deletions": 2,
+        "deletion_rate": 0.027,
+        "top_confusions": {
+          "f": 4,
+          "T": 3,
+          "<DEL>": 2,
+          "Y": 1,
+          "H": 1
+        }
+      },
+      "O_as_D": 2,
+      "D_as_O": 5,
+      "r_as_h": 0,
+      "h_as_r": 0,
+      "t_as_l": 0,
+      "t_as_T": 3
+    },
+    "v21": {
+      "O": {
+        "total": 78,
+        "correct": 67,
+        "accuracy": 0.859,
+        "deletions": 0,
+        "deletion_rate": 0.0,
+        "top_confusions": {
+          "o": 9,
+          "M": 1,
+          "c": 1
+        }
+      },
+      "D": {
+        "total": 81,
+        "correct": 73,
+        "accuracy": 0.9012,
+        "deletions": 1,
+        "deletion_rate": 0.0123,
+        "top_confusions": {
+          "O": 4,
+          "o": 1,
+          "n": 1,
+          "l": 1,
+          "<DEL>": 1
+        }
+      },
+      "r": {
+        "total": 83,
+        "correct": 76,
+        "accuracy": 0.9157,
+        "deletions": 0,
+        "deletion_rate": 0.0,
+        "top_confusions": {
+          "n": 3,
+          "R": 2,
+          "T": 1,
+          "y": 1
+        }
+      },
+      "h": {
+        "total": 95,
+        "correct": 89,
+        "accuracy": 0.9368,
+        "deletions": 0,
+        "deletion_rate": 0.0,
+        "top_confusions": {
+          "H": 2,
+          "d": 1,
+          "n": 1,
+          "L": 1,
+          "b": 1
+        }
+      },
+      "t": {
+        "total": 74,
+        "correct": 65,
+        "accuracy": 0.8784,
+        "deletions": 1,
+        "deletion_rate": 0.0135,
+        "top_confusions": {
+          "T": 2,
+          "Y": 2,
+          "r": 1,
+          "f": 1,
+          "F": 1,
+          "l": 1
+        }
+      },
+      "O_as_D": 0,
+      "D_as_O": 4,
+      "r_as_h": 0,
+      "h_as_r": 0,
+      "t_as_l": 1,
+      "t_as_T": 2
+    }
+  },
+  "required_probes": {
+    "v20": {
+      "total": 42,
+      "exact_matches": 29,
+      "seq_accuracy": 0.6905,
+      "cer": 0.075,
+      "details": [
+        {
+          "probe": "QXMPZ [EMNIST test #1]",
+          "target": "QXMPZ",
+          "pred": "QXMPZ",
+          "exact": true,
+          "conf": 0.4229,
+          "uncertain": false
+        },
+        {
+          "probe": "QXMPZ [EMNIST test #2]",
+          "target": "QXMPZ",
+          "pred": "GXMPT",
+          "exact": false,
+          "conf": 0.3796,
+          "uncertain": false
+        },
+        {
+          "probe": "QXMPZ [EMNIST test #3]",
+          "target": "QXMPZ",
+          "pred": "QXMPZ",
+          "exact": true,
+          "conf": 0.8645,
+          "uncertain": false
+        },
+        {
+          "probe": "QXMPZ [EMNIST test #4]",
+          "target": "QXMPZ",
+          "pred": "QxMPZ",
+          "exact": false,
+          "conf": 0.1774,
+          "uncertain": true
+        },
+        {
+          "probe": "QXMPZ [PRISTINA.TTF]",
+          "target": "QXMPZ",
+          "pred": "QXMIPE",
+          "exact": false,
+          "conf": 0.1668,
+          "uncertain": true
+        },
+        {
+          "probe": "QXMPZ [mvboli.ttf]",
+          "target": "QXMPZ",
+          "pred": "QXMPZ",
+          "exact": true,
+          "conf": 0.9576,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [EMNIST test #1]",
+          "target": "aBcDe",
+          "pred": "cBODe",
+          "exact": false,
+          "conf": 0.2818,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [EMNIST test #2]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.9077,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [EMNIST test #3]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.5195,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [EMNIST test #4]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.8541,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [PRISTINA.TTF]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.5158,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [mvboli.ttf]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.9276,
+          "uncertain": false
+        },
+        {
+          "probe": "lloo [EMNIST test #1]",
+          "target": "lloo",
+          "pred": "lloo",
+          "exact": true,
+          "conf": 0.2809,
+          "uncertain": false
+        },
+        {
+          "probe": "lloo [EMNIST test #2]",
+          "target": "lloo",
+          "pred": "Voo",
+          "exact": false,
+          "conf": 0.247,
+          "uncertain": false
+        },
+        {
+          "probe": "lloo [EMNIST test #3]",
+          "target": "lloo",
+          "pred": "loo",
+          "exact": false,
+          "conf": 0.2011,
+          "uncertain": true
+        },
+        {
+          "probe": "lloo [EMNIST test #4]",
+          "target": "lloo",
+          "pred": "loo",
+          "exact": false,
+          "conf": 0.6755,
+          "uncertain": false
+        },
+        {
+          "probe": "lloo [PRISTINA.TTF]",
+          "target": "lloo",
+          "pred": "loo",
+          "exact": false,
+          "conf": 0.3983,
+          "uncertain": false
+        },
+        {
+          "probe": "lloo [mvboli.ttf]",
+          "target": "lloo",
+          "pred": "lloo",
+          "exact": true,
+          "conf": 0.8262,
+          "uncertain": false
+        },
+        {
+          "probe": "rnvv [EMNIST test #1]",
+          "target": "rnvv",
+          "pred": "rnvv",
+          "exact": true,
+          "conf": 0.4479,
+          "uncertain": false
+        },
+        {
+          "probe": "rnvv [EMNIST test #2]",
+          "target": "rnvv",
+          "pred": "rnvv",
+          "exact": true,
+          "conf": 0.3611,
+          "uncertain": false
+        },
+        {
+          "probe": "rnvv [EMNIST test #3]",
+          "target": "rnvv",
+          "pred": "rnvv",
+          "exact": true,
+          "conf": 0.7809,
+          "uncertain": false
+        },
+        {
+          "probe": "rnvv [EMNIST test #4]",
+          "target": "rnvv",
+          "pred": "rvvV",
+          "exact": false,
+          "conf": 0.15,
+          "uncertain": true
+        },
+        {
+          "probe": "rnvv [PRISTINA.TTF]",
+          "target": "rnvv",
+          "pred": "rnv",
+          "exact": false,
+          "conf": 0.23,
+          "uncertain": true
+        },
+        {
+          "probe": "rnvv [mvboli.ttf]",
+          "target": "rnvv",
+          "pred": "rnvv",
+          "exact": true,
+          "conf": 0.2599,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [EMNIST test #1]",
+          "target": "xQzPm",
+          "pred": "xQzPm",
+          "exact": true,
+          "conf": 0.2676,
+          "uncertain": true
+        },
+        {
+          "probe": "xQzPm [EMNIST test #2]",
+          "target": "xQzPm",
+          "pred": "xAzPm",
+          "exact": false,
+          "conf": 0.4369,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [EMNIST test #3]",
+          "target": "xQzPm",
+          "pred": "xQzPm",
+          "exact": true,
+          "conf": 0.8451,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [EMNIST test #4]",
+          "target": "xQzPm",
+          "pred": "xQzPm",
+          "exact": true,
+          "conf": 0.8539,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [PRISTINA.TTF]",
+          "target": "xQzPm",
+          "pred": "xQzPm",
+          "exact": true,
+          "conf": 0.9049,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [mvboli.ttf]",
+          "target": "xQzPm",
+          "pred": "xQzPm",
+          "exact": true,
+          "conf": 0.9324,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [EMNIST test #1]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.8832,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [EMNIST test #2]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.9242,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [EMNIST test #3]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.9551,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [EMNIST test #4]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.9432,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [PRISTINA.TTF]",
+          "target": "HELLO",
+          "pred": "HELEO",
+          "exact": false,
+          "conf": 0.2592,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [mvboli.ttf]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.9513,
+          "uncertain": false
+        },
+        {
+          "probe": "Alpha Vision [EMNIST test #1]",
+          "target": "Alpha Vision",
+          "pred": "Aipha Vision",
+          "exact": false,
+          "conf": 0.4887,
+          "uncertain": false
+        },
+        {
+          "probe": "Alpha Vision [EMNIST test #2]",
+          "target": "Alpha Vision",
+          "pred": "Alpha Vision",
+          "exact": true,
+          "conf": 0.5005,
+          "uncertain": false
+        },
+        {
+          "probe": "Alpha Vision [EMNIST test #3]",
+          "target": "Alpha Vision",
+          "pred": "Alpha Vision",
+          "exact": true,
+          "conf": 0.4154,
+          "uncertain": true
+        },
+        {
+          "probe": "Alpha Vision [EMNIST test #4]",
+          "target": "Alpha Vision",
+          "pred": "Alpha Vision",
+          "exact": true,
+          "conf": 0.3981,
+          "uncertain": false
+        },
+        {
+          "probe": "Alpha Vision [PRISTINA.TTF]",
+          "target": "Alpha Vision",
+          "pred": "Alpha Vision",
+          "exact": true,
+          "conf": 0.4568,
+          "uncertain": false
+        },
+        {
+          "probe": "Alpha Vision [mvboli.ttf]",
+          "target": "Alpha Vision",
+          "pred": "Alpha Vision",
+          "exact": true,
+          "conf": 0.9076,
+          "uncertain": false
+        }
+      ]
+    },
+    "v21": {
+      "total": 42,
+      "exact_matches": 27,
+      "seq_accuracy": 0.6429,
+      "cer": 0.0875,
+      "details": [
+        {
+          "probe": "QXMPZ [EMNIST test #1]",
+          "target": "QXMPZ",
+          "pred": "QXMPZ",
+          "exact": true,
+          "conf": 0.8553,
+          "uncertain": false
+        },
+        {
+          "probe": "QXMPZ [EMNIST test #2]",
+          "target": "QXMPZ",
+          "pred": "QXMPL",
+          "exact": false,
+          "conf": 0.3003,
+          "uncertain": true
+        },
+        {
+          "probe": "QXMPZ [EMNIST test #3]",
+          "target": "QXMPZ",
+          "pred": "QXmpZ",
+          "exact": false,
+          "conf": 0.2279,
+          "uncertain": false
+        },
+        {
+          "probe": "QXMPZ [EMNIST test #4]",
+          "target": "QXMPZ",
+          "pred": "QXMPZ",
+          "exact": true,
+          "conf": 0.3368,
+          "uncertain": false
+        },
+        {
+          "probe": "QXMPZ [PRISTINA.TTF]",
+          "target": "QXMPZ",
+          "pred": "QXYPE",
+          "exact": false,
+          "conf": 0.1559,
+          "uncertain": true
+        },
+        {
+          "probe": "QXMPZ [mvboli.ttf]",
+          "target": "QXMPZ",
+          "pred": "QXMPZ",
+          "exact": true,
+          "conf": 0.9659,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [EMNIST test #1]",
+          "target": "aBcDe",
+          "pred": "cBcDe",
+          "exact": false,
+          "conf": 0.8801,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [EMNIST test #2]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.8817,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [EMNIST test #3]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.6726,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [EMNIST test #4]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.8756,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [PRISTINA.TTF]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.5948,
+          "uncertain": false
+        },
+        {
+          "probe": "aBcDe [mvboli.ttf]",
+          "target": "aBcDe",
+          "pred": "aBcDe",
+          "exact": true,
+          "conf": 0.9662,
+          "uncertain": false
+        },
+        {
+          "probe": "lloo [EMNIST test #1]",
+          "target": "lloo",
+          "pred": "lloo",
+          "exact": true,
+          "conf": 0.3178,
+          "uncertain": false
+        },
+        {
+          "probe": "lloo [EMNIST test #2]",
+          "target": "lloo",
+          "pred": "Voo",
+          "exact": false,
+          "conf": 0.0851,
+          "uncertain": true
+        },
+        {
+          "probe": "lloo [EMNIST test #3]",
+          "target": "lloo",
+          "pred": "loo",
+          "exact": false,
+          "conf": 0.2547,
+          "uncertain": false
+        },
+        {
+          "probe": "lloo [EMNIST test #4]",
+          "target": "lloo",
+          "pred": "lloo",
+          "exact": true,
+          "conf": 0.2904,
+          "uncertain": false
+        },
+        {
+          "probe": "lloo [PRISTINA.TTF]",
+          "target": "lloo",
+          "pred": "loo",
+          "exact": false,
+          "conf": 0.1849,
+          "uncertain": true
+        },
+        {
+          "probe": "lloo [mvboli.ttf]",
+          "target": "lloo",
+          "pred": "lloo",
+          "exact": true,
+          "conf": 0.8395,
+          "uncertain": false
+        },
+        {
+          "probe": "rnvv [EMNIST test #1]",
+          "target": "rnvv",
+          "pred": "rnvv",
+          "exact": true,
+          "conf": 0.1394,
+          "uncertain": true
+        },
+        {
+          "probe": "rnvv [EMNIST test #2]",
+          "target": "rnvv",
+          "pred": "rnvv",
+          "exact": true,
+          "conf": 0.6449,
+          "uncertain": false
+        },
+        {
+          "probe": "rnvv [EMNIST test #3]",
+          "target": "rnvv",
+          "pred": "rnvv",
+          "exact": true,
+          "conf": 0.9015,
+          "uncertain": false
+        },
+        {
+          "probe": "rnvv [EMNIST test #4]",
+          "target": "rnvv",
+          "pred": "rNVV",
+          "exact": false,
+          "conf": 0.1871,
+          "uncertain": false
+        },
+        {
+          "probe": "rnvv [PRISTINA.TTF]",
+          "target": "rnvv",
+          "pred": "mnvv",
+          "exact": false,
+          "conf": 0.0674,
+          "uncertain": true
+        },
+        {
+          "probe": "rnvv [mvboli.ttf]",
+          "target": "rnvv",
+          "pred": "rnvv",
+          "exact": true,
+          "conf": 0.7342,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [EMNIST test #1]",
+          "target": "xQzPm",
+          "pred": "xQzPm",
+          "exact": true,
+          "conf": 0.3309,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [EMNIST test #2]",
+          "target": "xQzPm",
+          "pred": "xAzPm",
+          "exact": false,
+          "conf": 0.2795,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [EMNIST test #3]",
+          "target": "xQzPm",
+          "pred": "xQzPm",
+          "exact": true,
+          "conf": 0.8365,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [EMNIST test #4]",
+          "target": "xQzPm",
+          "pred": "xQzPm",
+          "exact": true,
+          "conf": 0.8352,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [PRISTINA.TTF]",
+          "target": "xQzPm",
+          "pred": "XQzPm",
+          "exact": false,
+          "conf": 0.44,
+          "uncertain": false
+        },
+        {
+          "probe": "xQzPm [mvboli.ttf]",
+          "target": "xQzPm",
+          "pred": "xQzPm",
+          "exact": true,
+          "conf": 0.9316,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [EMNIST test #1]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.9658,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [EMNIST test #2]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.9687,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [EMNIST test #3]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.9718,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [EMNIST test #4]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.9684,
+          "uncertain": false
+        },
+        {
+          "probe": "HELLO [PRISTINA.TTF]",
+          "target": "HELLO",
+          "pred": "HEIIO",
+          "exact": false,
+          "conf": 0.0816,
+          "uncertain": true
+        },
+        {
+          "probe": "HELLO [mvboli.ttf]",
+          "target": "HELLO",
+          "pred": "HELLO",
+          "exact": true,
+          "conf": 0.9826,
+          "uncertain": false
+        },
+        {
+          "probe": "Alpha Vision [EMNIST test #1]",
+          "target": "Alpha Vision",
+          "pred": "Alpha vision",
+          "exact": false,
+          "conf": 0.445,
+          "uncertain": true
+        },
+        {
+          "probe": "Alpha Vision [EMNIST test #2]",
+          "target": "Alpha Vision",
+          "pred": "Alpha Vision",
+          "exact": true,
+          "conf": 0.42,
+          "uncertain": false
+        },
+        {
+          "probe": "Alpha Vision [EMNIST test #3]",
+          "target": "Alpha Vision",
+          "pred": "Alpha Vipion",
+          "exact": false,
+          "conf": 0.3148,
+          "uncertain": true
+        },
+        {
+          "probe": "Alpha Vision [EMNIST test #4]",
+          "target": "Alpha Vision",
+          "pred": "Aipha Vision",
+          "exact": false,
+          "conf": 0.4575,
+          "uncertain": false
+        },
+        {
+          "probe": "Alpha Vision [PRISTINA.TTF]",
+          "target": "Alpha Vision",
+          "pred": "Alpha Vision",
+          "exact": true,
+          "conf": 0.3597,
+          "uncertain": false
+        },
+        {
+          "probe": "Alpha Vision [mvboli.ttf]",
+          "target": "Alpha Vision",
+          "pred": "Alpha Vision",
+          "exact": true,
+          "conf": 0.929,
+          "uncertain": false
+        }
+      ]
+    }
+  },
+  "canvas_checks": {
+    "v20": [
+      {
+        "case": "faint_crossbar_at",
+        "target": "at",
+        "pred": "al",
+        "conf": 0.7361,
+        "uncertain": false
+      },
+      {
+        "case": "canvas_clean_HELLO",
+        "target": "HELLO",
+        "pred": "HELLO",
+        "conf": 0.8933,
+        "uncertain": false
+      },
+      {
+        "case": "canvas_flat_left_O_HELLO",
+        "target": "HELLO",
+        "pred": "HELLD",
+        "conf": 0.9141,
+        "uncertain": false
+      },
+      {
+        "case": "canvas_lloo_rnvv",
+        "target": "lloo rnvv",
+        "pred": "loo rnvv",
+        "conf": 0.7933,
+        "uncertain": false
+      }
+    ],
+    "v21": [
+      {
+        "case": "faint_crossbar_at",
+        "target": "at",
+        "pred": "al",
+        "conf": 0.3842,
+        "uncertain": false
+      },
+      {
+        "case": "canvas_clean_HELLO",
+        "target": "HELLO",
+        "pred": "HELLO",
+        "conf": 0.3841,
+        "uncertain": false
+      },
+      {
+        "case": "canvas_flat_left_O_HELLO",
+        "target": "HELLO",
+        "pred": "HELLD",
+        "conf": 0.2816,
+        "uncertain": true
+      },
+      {
+        "case": "canvas_lloo_rnvv",
+        "target": "lloo rnvv",
+        "pred": "lloo rnvv",
+        "conf": 0.8749,
+        "uncertain": false
+      }
+    ]
+  },
+  "ood_and_rejection": {
+    "v20": {
+      "blank_rejected": 3,
+      "blank_total": 3,
+      "invalid_input_raises_error": true,
+      "multiline_rejected": true,
+      "independent_ood_rejected": 43,
+      "independent_ood_total": 45,
+      "independent_ood_rejection_rate": 0.9556
+    },
+    "v21": {
+      "blank_rejected": 3,
+      "blank_total": 3,
+      "invalid_input_raises_error": true,
+      "multiline_rejected": true,
+      "independent_ood_rejected": 44,
+      "independent_ood_total": 45,
+      "independent_ood_rejection_rate": 0.9778
+    }
+  },
+  "latency_and_memory": {
+    "v20": {
+      "n_timed": 80,
+      "mean_ms": 83.33,
+      "p50_ms": 82.95,
+      "p95_ms": 126.73,
+      "checkpoint_mb": 5.71,
+      "rss_mb": 846.35,
+      "peak_traced_py_mb": 1.19
+    },
+    "v21": {
+      "n_timed": 80,
+      "mean_ms": 101.03,
+      "p50_ms": 98.9,
+      "p95_ms": 159.48,
+      "checkpoint_mb": 5.71,
+      "rss_mb": 841.81,
+      "peak_traced_py_mb": 2.34
+    }
+  }
+}

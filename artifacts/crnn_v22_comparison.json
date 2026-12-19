@@ -1,0 +1,89 @@
+{
+  "v22_on_iam_slice_full_74": {
+    "count": 300,
+    "cer": 0.18890874106652006,
+    "wer": 0.5255186038854133,
+    "exact_accuracy": 0.020000000000000018,
+    "latency_ms_mean": 146.46292343786627
+  },
+  "v22_on_iam_slice_common_53": {
+    "count": 62,
+    "cer": 0.16379006692497358,
+    "wer": 0.4747663551401869,
+    "exact_accuracy": 0.032258064516129004
+  },
+  "v22_on_gnhk_word_slice_common_53": {
+    "count": 353,
+    "cer": 0.45512010113780027,
+    "wer": 0.7478753541076487,
+    "exact_accuracy": 0.291784702549575
+  },
+  "v20_on_iam_slice": {
+    "available": true,
+    "checkpoint": "artifacts/alphavision_crnn.pt",
+    "full_74class_eval": {
+      "count": 300,
+      "cer": 0.39623419461242443,
+      "wer": 0.8235100428054001,
+      "exact_accuracy": 0.0
+    },
+    "common_53class_letters_only": {
+      "count": 62,
+      "cer": 0.3117294822120465,
+      "wer": 0.7214953271028037,
+      "exact_accuracy": 0.0
+    },
+    "latency_ms_mean": 69.20582066581119
+  },
+  "v20_on_gnhk_word_slice": {
+    "available": true,
+    "checkpoint": "artifacts/alphavision_crnn.pt",
+    "full_74class_eval": {
+      "count": 400,
+      "cer": 0.37369640787949016,
+      "wer": 0.6475,
+      "exact_accuracy": 0.37
+    },
+    "common_53class_letters_only": {
+      "count": 353,
+      "cer": 0.3463969658659924,
+      "wer": 0.5977337110481586,
+      "exact_accuracy": 0.41926345609065163
+    },
+    "latency_ms_mean": 17.40701025002636
+  },
+  "v21_on_iam_slice": {
+    "available": true,
+    "checkpoint": "artifacts/alphavision_crnn_v21.pt",
+    "full_74class_eval": {
+      "count": 300,
+      "cer": 0.3655167674546454,
+      "wer": 0.787619361211722,
+      "exact_accuracy": 0.0033333333333332993
+    },
+    "common_53class_letters_only": {
+      "count": 62,
+      "cer": 0.2743923916872138,
+      "wer": 0.6897196261682244,
+      "exact_accuracy": 0.016129032258064502
+    },
+    "latency_ms_mean": 85.05541233248853
+  },
+  "v21_on_gnhk_word_slice": {
+    "available": true,
+    "checkpoint": "artifacts/alphavision_crnn_v21.pt",
+    "full_74class_eval": {
+      "count": 400,
+      "cer": 0.41946697566628044,
+      "wer": 0.7025,
+      "exact_accuracy": 0.3125
+    },
+    "common_53class_letters_only": {
+      "count": 353,
+      "cer": 0.393173198482933,
+      "wer": 0.6628895184135978,
+      "exact_accuracy": 0.3541076487252124
+    },
+    "latency_ms_mean": 20.832018251530826
+  }
+}

@@ -1,0 +1,839 @@
+{
+  "train_mode": "iam_plus_permissive",
+  "include_iam": true,
+  "preprocess_profile": {
+    "name": "v21",
+    "horiz_scale": 1.25,
+    "max_width": 640,
+    "dual_threshold": true,
+    "thin_stroke_max_scale": 1.0,
+    "suppress_edge_lines": true
+  },
+  "checkpoint_path": "artifacts/alphavision_crnn_v21.pt",
+  "calibration_path": "artifacts/crnn_calibration_v21.json",
+  "calibration_thresholds": {
+    "temperature": 1.05695,
+    "char_cal_coef": 1.0,
+    "char_cal_intercept": 0.0,
+    "seq_cal_coef": 1.324535,
+    "seq_cal_intercept": -2.822626,
+    "min_sequence_confidence": 0.1604,
+    "min_char_confidence": 0.4277,
+    "max_active_entropy": 0.2193,
+    "max_logit_energy": -7.6372
+  },
+  "benchmarks": {
+    "gnhk_test_words": {
+      "total_samples": 800,
+      "total_target_chars": 3906,
+      "total_char_edits": 1646,
+      "exact_matches": 237,
+      "cer": 0.4214029697900666,
+      "ser": 0.70375,
+      "seq_accuracy": 0.29625,
+      "case_insensitive_cer": 0.40296979006656425,
+      "case_insensitive_ser": 0.665,
+      "case_insensitive_seq_accuracy": 0.33499999999999996,
+      "decode_mode": "beam_search",
+      "coverage": 0.4075,
+      "accepted_samples": 326,
+      "rejected_as_uncertain": 474,
+      "selective_cer": 0.1380191693290735,
+      "selective_seq_accuracy": 0.5674846625766872,
+      "char_calibration": {
+        "count": 3052,
+        "ece": 0.0448,
+        "mce": 0.2246,
+        "brier": 0.1332,
+        "empirical_accuracy": 0.7631,
+        "mean_confidence": 0.7416
+      },
+      "sequence_calibration": {
+        "count": 800,
+        "ece": 0.0366,
+        "mce": 0.1129,
+        "brier": 0.1249,
+        "empirical_accuracy": 0.2963,
+        "mean_confidence": 0.275
+      },
+      "failure_examples": [
+        {
+          "target": "achieve",
+          "predicted": "achreve",
+          "edit_distance": 1,
+          "sequence_confidence": 0.3527,
+          "is_uncertain": false
+        },
+        {
+          "target": "during",
+          "predicted": "duing",
+          "edit_distance": 1,
+          "sequence_confidence": 0.0966,
+          "is_uncertain": true
+        },
+        {
+          "target": "this",
+          "predicted": "ths",
+          "edit_distance": 1,
+          "sequence_confidence": 0.2443,
+          "is_uncertain": false
+        },
+        {
+          "target": "period",
+          "predicted": "ferod",
+          "edit_distance": 2,
+          "sequence_confidence": 0.3138,
+          "is_uncertain": false
+        },
+        {
+          "target": "memtorship",
+          "predicted": "menorshp",
+          "edit_distance": 3,
+          "sequence_confidence": 0.1307,
+          "is_uncertain": true
+        }
+      ]
+    },
+    "gnhk_test_words_greedy_comparison": {
+      "total_samples": 800,
+      "total_target_chars": 3906,
+      "total_char_edits": 1653,
+      "exact_matches": 236,
+      "cer": 0.42319508448540705,
+      "ser": 0.7050000000000001,
+      "seq_accuracy": 0.29499999999999993,
+      "case_insensitive_cer": 0.405273937532002,
+      "case_insensitive_ser": 0.66625,
+      "case_insensitive_seq_accuracy": 0.33375,
+      "decode_mode": "greedy",
+      "coverage": 0.4088,
+      "accepted_samples": 327,
+      "rejected_as_uncertain": 473,
+      "selective_cer": 0.13702995538559593,
+      "selective_seq_accuracy": 0.5657492354740061,
+      "char_calibration": {
+        "count": 3018,
+        "ece": 0.0446,
+        "mce": 0.2268,
+        "brier": 0.1322,
+        "empirical_accuracy": 0.7694,
+        "mean_confidence": 0.7476
+      },
+      "sequence_calibration": {
+        "count": 800,
+        "ece": 0.0379,
+        "mce": 0.1255,
+        "brier": 0.1248,
+        "empirical_accuracy": 0.295,
+        "mean_confidence": 0.2766
+      },
+      "failure_examples": [
+        {
+          "target": "achieve",
+          "predicted": "achreve",
+          "edit_distance": 1,
+          "sequence_confidence": 0.3527,
+          "is_uncertain": false
+        },
+        {
+          "target": "during",
+          "predicted": "duing",
+          "edit_distance": 1,
+          "sequence_confidence": 0.0966,
+          "is_uncertain": true
+        },
+        {
+          "target": "this",
+          "predicted": "ths",
+          "edit_distance": 1,
+          "sequence_confidence": 0.2443,
+          "is_uncertain": false
+        },
+        {
+          "target": "period",
+          "predicted": "ferod",
+          "edit_distance": 2,
+          "sequence_confidence": 0.3138,
+          "is_uncertain": false
+        },
+        {
+          "target": "memtorship",
+          "predicted": "menorshp",
+          "edit_distance": 3,
+          "sequence_confidence": 0.1307,
+          "is_uncertain": true
+        }
+      ]
+    },
+    "gnhk_test_phrases": {
+      "total_samples": 800,
+      "total_target_chars": 8056,
+      "total_char_edits": 3571,
+      "exact_matches": 85,
+      "cer": 0.4432720953326713,
+      "ser": 0.89375,
+      "seq_accuracy": 0.10624999999999996,
+      "case_insensitive_cer": 0.4282522343594836,
+      "case_insensitive_ser": 0.86875,
+      "case_insensitive_seq_accuracy": 0.13124999999999998,
+      "decode_mode": "beam_search",
+      "coverage": 0.2888,
+      "accepted_samples": 231,
+      "rejected_as_uncertain": 569,
+      "selective_cer": 0.13087843833185447,
+      "selective_seq_accuracy": 0.3116883116883117,
+      "char_calibration": {
+        "count": 5940,
+        "ece": 0.0425,
+        "mce": 0.3292,
+        "brier": 0.1342,
+        "empirical_accuracy": 0.7818,
+        "mean_confidence": 0.7576
+      },
+      "sequence_calibration": {
+        "count": 800,
+        "ece": 0.1002,
+        "mce": 0.4408,
+        "brier": 0.0878,
+        "empirical_accuracy": 0.1062,
+        "mean_confidence": 0.2064
+      },
+      "failure_examples": [
+        {
+          "target": "what I",
+          "predicted": "What I",
+          "edit_distance": 1,
+          "sequence_confidence": 0.4175,
+          "is_uncertain": false
+        },
+        {
+          "target": "hope to",
+          "predicted": "hopel to",
+          "edit_distance": 1,
+          "sequence_confidence": 0.5011,
+          "is_uncertain": false
+        },
+        {
+          "target": "to achieve",
+          "predicted": "to achreve",
+          "edit_distance": 1,
+          "sequence_confidence": 0.4805,
+          "is_uncertain": false
+        },
+        {
+          "target": "achieve during",
+          "predicted": "aelaue  ig",
+          "edit_distance": 9,
+          "sequence_confidence": 0.0764,
+          "is_uncertain": true
+        },
+        {
+          "target": "during this",
+          "predicted": "duing ds",
+          "edit_distance": 4,
+          "sequence_confidence": 0.06,
+          "is_uncertain": true
+        }
+      ]
+    },
+    "iam_test_words": {
+      "total_samples": 800,
+      "total_target_chars": 3659,
+      "total_char_edits": 669,
+      "exact_matches": 450,
+      "cer": 0.18283684066684885,
+      "ser": 0.4375,
+      "seq_accuracy": 0.5625,
+      "case_insensitive_cer": 0.17655097021044,
+      "case_insensitive_ser": 0.43000000000000005,
+      "case_insensitive_seq_accuracy": 0.57,
+      "decode_mode": "beam_search",
+      "coverage": 0.6763,
+      "accepted_samples": 541,
+      "rejected_as_uncertain": 259,
+      "selective_cer": 0.09961685823754789,
+      "selective_seq_accuracy": 0.7282809611829945,
+      "char_calibration": {
+        "count": 3544,
+        "ece": 0.0169,
+        "mce": 0.3282,
+        "brier": 0.0925,
+        "empirical_accuracy": 0.8552,
+        "mean_confidence": 0.8417
+      },
+      "sequence_calibration": {
+        "count": 800,
+        "ece": 0.082,
+        "mce": 0.1506,
+        "brier": 0.1552,
+        "empirical_accuracy": 0.5625,
+        "mean_confidence": 0.4865
+      },
+      "failure_examples": [
+        {
+          "target": "first",
+          "predicted": "fint",
+          "edit_distance": 2,
+          "sequence_confidence": 0.8815,
+          "is_uncertain": false
+        },
+        {
+          "target": "ment",
+          "predicted": "meut",
+          "edit_distance": 1,
+          "sequence_confidence": 0.4983,
+          "is_uncertain": false
+        },
+        {
+          "target": "was",
+          "predicted": "wA",
+          "edit_distance": 2,
+          "sequence_confidence": 0.278,
+          "is_uncertain": true
+        },
+        {
+          "target": "obvious",
+          "predicted": "ofvovs",
+          "edit_distance": 3,
+          "sequence_confidence": 0.1521,
+          "is_uncertain": true
+        },
+        {
+          "target": "if",
+          "predicted": "f",
+          "edit_distance": 1,
+          "sequence_confidence": 0.0147,
+          "is_uncertain": true
+        }
+      ]
+    },
+    "iam_rwth_writer_disjoint_lines": {
+      "total_samples": 80,
+      "total_target_chars": 2312,
+      "total_char_edits": 497,
+      "exact_matches": 3,
+      "cer": 0.21496539792387542,
+      "ser": 0.9625,
+      "seq_accuracy": 0.03749999999999998,
+      "case_insensitive_cer": 0.21193771626297578,
+      "case_insensitive_ser": 0.95,
+      "case_insensitive_seq_accuracy": 0.050000000000000044,
+      "decode_mode": "beam_search",
+      "coverage": 0.1125,
+      "accepted_samples": 9,
+      "rejected_as_uncertain": 71,
+      "selective_cer": 0.07983193277310924,
+      "selective_seq_accuracy": 0.2222222222222222,
+      "char_calibration": {
+        "count": 2212,
+        "ece": 0.0405,
+        "mce": 0.13,
+        "brier": 0.1037,
+        "empirical_accuracy": 0.8395,
+        "mean_confidence": 0.7992
+      },
+      "sequence_calibration": {
+        "count": 80,
+        "ece": 0.2275,
+        "mce": 0.6235,
+        "brier": 0.0923,
+        "empirical_accuracy": 0.0375,
+        "mean_confidence": 0.265
+      },
+      "failure_examples": [
+        {
+          "target": "The word Shamir was used as a",
+          "predicted": "The word shamir was used as a",
+          "edit_distance": 1,
+          "sequence_confidence": 0.4579,
+          "is_uncertain": true
+        },
+        {
+          "target": "of twelve or thirteen under the",
+          "predicted": "of teelve an theiten ander the",
+          "edit_distance": 7,
+          "sequence_confidence": 0.1941,
+          "is_uncertain": true
+        },
+        {
+          "target": "which occur less frequently than",
+          "predicted": "whis occr e fregunty tan",
+          "edit_distance": 10,
+          "sequence_confidence": 0.1084,
+          "is_uncertain": true
+        },
+        {
+          "target": "thirty even sixty miles from his",
+          "predicted": "thirty wer sitty mico fror tis",
+          "edit_distance": 9,
+          "sequence_confidence": 0.1532,
+          "is_uncertain": true
+        },
+        {
+          "target": "individual has become so complex",
+          "predicted": "individual has hecome so compler",
+          "edit_distance": 2,
+          "sequence_confidence": 0.3784,
+          "is_uncertain": true
+        }
+      ]
+    },
+    "arbitrary_random_emnist_test": {
+      "total_samples": 500,
+      "total_target_chars": 3237,
+      "total_char_edits": 426,
+      "exact_matches": 213,
+      "cer": 0.13160333642261354,
+      "ser": 0.5740000000000001,
+      "seq_accuracy": 0.42599999999999993,
+      "case_insensitive_cer": 0.07723200494284832,
+      "case_insensitive_ser": 0.392,
+      "case_insensitive_seq_accuracy": 0.608,
+      "decode_mode": "beam_search",
+      "coverage": 0.83,
+      "accepted_samples": 415,
+      "rejected_as_uncertain": 85,
+      "selective_cer": 0.113345521023766,
+      "selective_seq_accuracy": 0.47228915662650595,
+      "char_calibration": {
+        "count": 3244,
+        "ece": 0.0188,
+        "mce": 0.1459,
+        "brier": 0.0818,
+        "empirical_accuracy": 0.8711,
+        "mean_confidence": 0.8871
+      },
+      "sequence_calibration": {
+        "count": 500,
+        "ece": 0.0851,
+        "mce": 0.2572,
+        "brier": 0.1934,
+        "empirical_accuracy": 0.426,
+        "mean_confidence": 0.4913
+      },
+      "failure_examples": [
+        {
+          "target": "agp",
+          "predicted": "asP",
+          "edit_distance": 2,
+          "sequence_confidence": 0.0888,
+          "is_uncertain": true
+        },
+        {
+          "target": "RKAivEhMYAxG",
+          "predicted": "RKAhvEhMYAHG",
+          "edit_distance": 2,
+          "sequence_confidence": 0.144,
+          "is_uncertain": true
+        },
+        {
+          "target": "vo",
+          "predicted": "vO",
+          "edit_distance": 1,
+          "sequence_confidence": 0.2481,
+          "is_uncertain": false
+        },
+        {
+          "target": "Hnc Xb",
+          "predicted": "Hnc Xh",
+          "edit_distance": 1,
+          "sequence_confidence": 0.6892,
+          "is_uncertain": false
+        },
+        {
+          "target": "PTcaHtIIeDHp",
+          "predicted": "PTcnHTlleDHp",
+          "edit_distance": 4,
+          "sequence_confidence": 0.4232,
+          "is_uncertain": false
+        }
+      ]
+    },
+    "arbitrary_random_unseen_fonts_test": {
+      "total_samples": 400,
+      "total_target_chars": 2551,
+      "total_char_edits": 352,
+      "exact_matches": 222,
+      "cer": 0.13798510388083104,
+      "ser": 0.44499999999999995,
+      "seq_accuracy": 0.555,
+      "case_insensitive_cer": 0.12348098784790279,
+      "case_insensitive_ser": 0.4125,
+      "case_insensitive_seq_accuracy": 0.5875,
+      "decode_mode": "beam_search",
+      "coverage": 0.7275,
+      "accepted_samples": 291,
+      "rejected_as_uncertain": 109,
+      "selective_cer": 0.06623586429725363,
+      "selective_seq_accuracy": 0.7147766323024055,
+      "char_calibration": {
+        "count": 2507,
+        "ece": 0.0167,
+        "mce": 0.1152,
+        "brier": 0.0689,
+        "empirical_accuracy": 0.8823,
+        "mean_confidence": 0.8718
+      },
+      "sequence_calibration": {
+        "count": 400,
+        "ece": 0.0479,
+        "mce": 0.14,
+        "brier": 0.1387,
+        "empirical_accuracy": 0.555,
+        "mean_confidence": 0.5344
+      },
+      "failure_examples": [
+        {
+          "target": "qN aIPT",
+          "predicted": "qNagPT",
+          "edit_distance": 2,
+          "sequence_confidence": 0.2773,
+          "is_uncertain": true
+        },
+        {
+          "target": "rg",
+          "predicted": "ny",
+          "edit_distance": 2,
+          "sequence_confidence": 0.022,
+          "is_uncertain": true
+        },
+        {
+          "target": "totf",
+          "predicted": "toff",
+          "edit_distance": 1,
+          "sequence_confidence": 0.3903,
+          "is_uncertain": false
+        },
+        {
+          "target": "kqIqjcxkiHeA",
+          "predicted": "kqlqjcxkiHeA",
+          "edit_distance": 1,
+          "sequence_confidence": 0.8242,
+          "is_uncertain": false
+        },
+        {
+          "target": "JnbfDff",
+          "predicted": "gnbfof",
+          "edit_distance": 3,
+          "sequence_confidence": 0.0737,
+          "is_uncertain": true
+        }
+      ]
+    }
+  },
+  "lexicon_bias_audit": {
+    "english_words": {
+      "total_samples": 120,
+      "total_target_chars": 933,
+      "total_char_edits": 81,
+      "exact_matches": 76,
+      "cer": 0.08681672025723473,
+      "ser": 0.3666666666666667,
+      "seq_accuracy": 0.6333333333333333,
+      "case_insensitive_cer": 0.07288317256162916,
+      "case_insensitive_ser": 0.30000000000000004,
+      "case_insensitive_seq_accuracy": 0.7,
+      "decode_mode": "beam_search",
+      "coverage": 0.8417,
+      "accepted_samples": 101,
+      "rejected_as_uncertain": 19,
+      "selective_cer": 0.049136786188579015,
+      "selective_seq_accuracy": 0.7326732673267327,
+      "char_calibration": {
+        "count": 922,
+        "ece": 0.0168,
+        "mce": 0.1224,
+        "brier": 0.0437,
+        "empirical_accuracy": 0.9262,
+        "mean_confidence": 0.9122
+      },
+      "sequence_calibration": {
+        "count": 120,
+        "ece": 0.0843,
+        "mce": 0.3174,
+        "brier": 0.1425,
+        "empirical_accuracy": 0.6333,
+        "mean_confidence": 0.645
+      },
+      "failure_examples": [
+        {
+          "target": "BRIGHT",
+          "predicted": "BRJGHT",
+          "edit_distance": 1,
+          "sequence_confidence": 0.4453,
+          "is_uncertain": false
+        },
+        {
+          "target": "HELLO LETTER",
+          "predicted": "HELLO LETTFR",
+          "edit_distance": 1,
+          "sequence_confidence": 0.7246,
+          "is_uncertain": false
+        },
+        {
+          "target": "BOOK book",
+          "predicted": "BOOK noot",
+          "edit_distance": 2,
+          "sequence_confidence": 0.3005,
+          "is_uncertain": false
+        },
+        {
+          "target": "river",
+          "predicted": "rlver",
+          "edit_distance": 1,
+          "sequence_confidence": 0.7125,
+          "is_uncertain": false
+        },
+        {
+          "target": "glyph Vision",
+          "predicted": "gbjphi vron",
+          "edit_distance": 7,
+          "sequence_confidence": 0.0835,
+          "is_uncertain": true
+        }
+      ]
+    },
+    "letter_matched_random_permutations": {
+      "total_samples": 120,
+      "total_target_chars": 933,
+      "total_char_edits": 100,
+      "exact_matches": 60,
+      "cer": 0.10718113612004287,
+      "ser": 0.5,
+      "seq_accuracy": 0.5,
+      "case_insensitive_cer": 0.0932475884244373,
+      "case_insensitive_ser": 0.44166666666666665,
+      "case_insensitive_seq_accuracy": 0.5583333333333333,
+      "decode_mode": "beam_search",
+      "coverage": 0.7833,
+      "accepted_samples": 94,
+      "rejected_as_uncertain": 26,
+      "selective_cer": 0.06555090655509066,
+      "selective_seq_accuracy": 0.6276595744680851,
+      "char_calibration": {
+        "count": 922,
+        "ece": 0.0202,
+        "mce": 0.8305,
+        "brier": 0.051,
+        "empirical_accuracy": 0.91,
+        "mean_confidence": 0.9021
+      },
+      "sequence_calibration": {
+        "count": 120,
+        "ece": 0.1046,
+        "mce": 0.371,
+        "brier": 0.1532,
+        "empirical_accuracy": 0.5,
+        "mean_confidence": 0.5693
+      },
+      "failure_examples": [
+        {
+          "target": "eKpree",
+          "predicted": "eKprce",
+          "edit_distance": 1,
+          "sequence_confidence": 0.1926,
+          "is_uncertain": false
+        },
+        {
+          "target": "evOr",
+          "predicted": "eyDr",
+          "edit_distance": 2,
+          "sequence_confidence": 0.4794,
+          "is_uncertain": false
+        },
+        {
+          "target": "uhoes",
+          "predicted": "uhoen",
+          "edit_distance": 1,
+          "sequence_confidence": 0.3517,
+          "is_uncertain": false
+        },
+        {
+          "target": "IRTHGB",
+          "predicted": "JRTHGB",
+          "edit_distance": 1,
+          "sequence_confidence": 0.4071,
+          "is_uncertain": false
+        },
+        {
+          "target": "OLLEH ERTLET",
+          "predicted": "OLLzH ERTLET",
+          "edit_distance": 1,
+          "sequence_confidence": 0.2218,
+          "is_uncertain": true
+        }
+      ]
+    },
+    "cer_gap_random_minus_english": 0.0204,
+    "ser_gap_random_minus_english": 0.1333,
+    "mandatory_arbitrary_probes": [
+      {
+        "target": "QXMPZ",
+        "predicted": "QXMPZ",
+        "exact_match": true,
+        "edit_distance": 0,
+        "sequence_confidence": 0.9292,
+        "min_char_confidence": 0.9497,
+        "is_uncertain": false
+      },
+      {
+        "target": "aBcDe",
+        "predicted": "aBcDe",
+        "exact_match": true,
+        "edit_distance": 0,
+        "sequence_confidence": 0.9794,
+        "min_char_confidence": 0.9879,
+        "is_uncertain": false
+      },
+      {
+        "target": "lloo",
+        "predicted": "lloo",
+        "exact_match": true,
+        "edit_distance": 0,
+        "sequence_confidence": 0.6917,
+        "min_char_confidence": 0.8701,
+        "is_uncertain": false
+      },
+      {
+        "target": "rnvv",
+        "predicted": "rnvv",
+        "exact_match": true,
+        "edit_distance": 0,
+        "sequence_confidence": 0.8742,
+        "min_char_confidence": 0.9609,
+        "is_uncertain": false
+      },
+      {
+        "target": "xQzPm",
+        "predicted": "xQzPm",
+        "exact_match": true,
+        "edit_distance": 0,
+        "sequence_confidence": 0.4357,
+        "min_char_confidence": 0.5534,
+        "is_uncertain": false
+      },
+      {
+        "target": "hello world",
+        "predicted": "hello world",
+        "exact_match": true,
+        "edit_distance": 0,
+        "sequence_confidence": 0.953,
+        "min_char_confidence": 0.9616,
+        "is_uncertain": false
+      },
+      {
+        "target": "Alpha Vision",
+        "predicted": "tlpha Vision",
+        "exact_match": false,
+        "edit_distance": 1,
+        "sequence_confidence": 0.5583,
+        "min_char_confidence": 0.7248,
+        "is_uncertain": false
+      }
+    ]
+  },
+  "generalization_and_rejection": {
+    "stress_conditions": {
+      "dark_on_light": {
+        "total_samples": 35,
+        "total_target_chars": 234,
+        "total_char_edits": 32,
+        "exact_matches": 17,
+        "cer": 0.13675213675213677,
+        "ser": 0.5142857142857142,
+        "seq_accuracy": 0.48571428571428577,
+        "case_insensitive_cer": 0.10256410256410256,
+        "case_insensitive_ser": 0.4,
+        "case_insensitive_seq_accuracy": 0.6,
+        "uncertain_or_rejected_count": 5
+      },
+      "light_on_dark": {
+        "total_samples": 35,
+        "total_target_chars": 234,
+        "total_char_edits": 33,
+        "exact_matches": 16,
+        "cer": 0.14102564102564102,
+        "ser": 0.5428571428571429,
+        "seq_accuracy": 0.4571428571428571,
+        "case_insensitive_cer": 0.10256410256410256,
+        "case_insensitive_ser": 0.4,
+        "case_insensitive_seq_accuracy": 0.6,
+        "uncertain_or_rejected_count": 5
+      },
+      "thick_stroke": {
+        "total_samples": 35,
+        "total_target_chars": 234,
+        "total_char_edits": 43,
+        "exact_matches": 16,
+        "cer": 0.18376068376068377,
+        "ser": 0.5428571428571429,
+        "seq_accuracy": 0.4571428571428571,
+        "case_insensitive_cer": 0.1581196581196581,
+        "case_insensitive_ser": 0.48571428571428577,
+        "case_insensitive_seq_accuracy": 0.5142857142857142,
+        "uncertain_or_rejected_count": 13
+      },
+      "thin_stroke": {
+        "total_samples": 35,
+        "total_target_chars": 234,
+        "total_char_edits": 39,
+        "exact_matches": 15,
+        "cer": 0.16666666666666666,
+        "ser": 0.5714285714285714,
+        "seq_accuracy": 0.4285714285714286,
+        "case_insensitive_cer": 0.11538461538461539,
+        "case_insensitive_ser": 0.4,
+        "case_insensitive_seq_accuracy": 0.6,
+        "uncertain_or_rejected_count": 6
+      },
+      "slanted_rotated": {
+        "total_samples": 35,
+        "total_target_chars": 234,
+        "total_char_edits": 55,
+        "exact_matches": 12,
+        "cer": 0.23504273504273504,
+        "ser": 0.6571428571428571,
+        "seq_accuracy": 0.34285714285714286,
+        "case_insensitive_cer": 0.17094017094017094,
+        "case_insensitive_ser": 0.5714285714285714,
+        "case_insensitive_seq_accuracy": 0.4285714285714286,
+        "uncertain_or_rejected_count": 14
+      },
+      "small_res": {
+        "total_samples": 35,
+        "total_target_chars": 234,
+        "total_char_edits": 33,
+        "exact_matches": 17,
+        "cer": 0.14102564102564102,
+        "ser": 0.5142857142857142,
+        "seq_accuracy": 0.48571428571428577,
+        "case_insensitive_cer": 0.09401709401709402,
+        "case_insensitive_ser": 0.3142857142857143,
+        "case_insensitive_seq_accuracy": 0.6857142857142857,
+        "uncertain_or_rejected_count": 7
+      },
+      "wide_hi_res": {
+        "total_samples": 35,
+        "total_target_chars": 234,
+        "total_char_edits": 30,
+        "exact_matches": 20,
+        "cer": 0.1282051282051282,
+        "ser": 0.4285714285714286,
+        "seq_accuracy": 0.5714285714285714,
+        "case_insensitive_cer": 0.09401709401709402,
+        "case_insensitive_ser": 0.3142857142857143,
+        "case_insensitive_seq_accuracy": 0.6857142857142857,
+        "uncertain_or_rejected_count": 6
+      }
+    },
+    "rejection_checks": {
+      "blank_rejected": 3,
+      "blank_total": 3,
+      "invalid_input_raises_error": true,
+      "multiline_rejected": true,
+      "independent_ood_rejected": 42,
+      "independent_ood_total": 45,
+      "independent_ood_rejection_rate": 0.9333
+    }
+  }
+}

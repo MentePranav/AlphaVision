@@ -1,0 +1,25 @@
+# Restricted IAM-trained checkpoints (provisioned privately via secrets at runtime)
+artifacts/alphavision_crnn.pt
+artifacts/alphavision_crnn_v21.pt
+artifacts/alphavision_crnn_v22.pt
+artifacts/*_stage1*.pt
+artifacts/*_resume*.pt
+
+# Virtual environments & Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Datasets, archives, backups, secrets & logs
+/data/
+/archive/
+*_backup*/
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+.env
+.env.*
+*.log

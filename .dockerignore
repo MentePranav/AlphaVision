@@ -1,0 +1,14 @@
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+data
+archive
+*.log
+.env
+.env.*
+.streamlit/secrets.toml
+.streamlit/credentials.toml

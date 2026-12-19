@@ -1,0 +1,239 @@
+{
+  "temperature": 1.160606,
+  "validation_calibration": {
+    "val_samples": 12480,
+    "val_accuracy": 0.95449,
+    "raw_nll": 0.13403,
+    "calibrated_nll": 0.13172,
+    "raw_ece": 0.00518,
+    "calibrated_ece": 0.00371,
+    "raw_brier": 0.06522,
+    "calibrated_brier": 0.06526
+  },
+  "thresholds": {
+    "confidence_min": 0.7,
+    "margin_min": 0.25,
+    "entropy_max": 0.35,
+    "proto_cosine_min": 0.7197,
+    "logit_energy_min": 6.4566
+  },
+  "validation_gate_summary": {
+    "id_coverage": 0.892,
+    "id_selective_accuracy": 0.9818,
+    "ood_total_probes": 1000,
+    "ood_pre_rejected": 200,
+    "ood_model_rejected": 738,
+    "ood_overall_rejection_rate": 0.938,
+    "ood_auroc_proto_cosine": 0.9845,
+    "ood_auroc_logit_energy": 0.955
+  },
+  "experiments": {
+    "risk_coverage_sweep": [
+      {
+        "threshold": 0.35,
+        "coverage": 0.999,
+        "selective_accuracy": 0.9552,
+        "error_catch_rate": 0.0158
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.9979,
+        "selective_accuracy": 0.9557,
+        "error_catch_rate": 0.0282
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.9959,
+        "selective_accuracy": 0.9566,
+        "error_catch_rate": 0.0511
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.9925,
+        "selective_accuracy": 0.9583,
+        "error_catch_rate": 0.0898
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.9803,
+        "selective_accuracy": 0.9639,
+        "error_catch_rate": 0.2218
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.9663,
+        "selective_accuracy": 0.9696,
+        "error_catch_rate": 0.3539
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.9512,
+        "selective_accuracy": 0.9746,
+        "error_catch_rate": 0.4683
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.9342,
+        "selective_accuracy": 0.9805,
+        "error_catch_rate": 0.6004
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.9178,
+        "selective_accuracy": 0.9844,
+        "error_catch_rate": 0.6849
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.8979,
+        "selective_accuracy": 0.9879,
+        "error_catch_rate": 0.7606
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.8778,
+        "selective_accuracy": 0.9913,
+        "error_catch_rate": 0.8327
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.8568,
+        "selective_accuracy": 0.9945,
+        "error_catch_rate": 0.8961
+      }
+    ],
+    "margin_sweep": [
+      {
+        "threshold": 0.05,
+        "correct_id_reject_rate": 0.0031,
+        "error_catch_rate": 0.0704
+      },
+      {
+        "threshold": 0.08,
+        "correct_id_reject_rate": 0.0051,
+        "error_catch_rate": 0.118
+      },
+      {
+        "threshold": 0.1,
+        "correct_id_reject_rate": 0.0067,
+        "error_catch_rate": 0.162
+      },
+      {
+        "threshold": 0.12,
+        "correct_id_reject_rate": 0.0087,
+        "error_catch_rate": 0.206
+      },
+      {
+        "threshold": 0.15,
+        "correct_id_reject_rate": 0.0109,
+        "error_catch_rate": 0.2518
+      },
+      {
+        "threshold": 0.2,
+        "correct_id_reject_rate": 0.0157,
+        "error_catch_rate": 0.3081
+      },
+      {
+        "threshold": 0.25,
+        "correct_id_reject_rate": 0.0205,
+        "error_catch_rate": 0.3715
+      }
+    ],
+    "entropy_sweep": [
+      {
+        "threshold": 0.35,
+        "correct_id_reject_rate": 0.0049,
+        "error_catch_rate": 0.0739
+      },
+      {
+        "threshold": 0.4,
+        "correct_id_reject_rate": 0.0028,
+        "error_catch_rate": 0.0475
+      },
+      {
+        "threshold": 0.45,
+        "correct_id_reject_rate": 0.0016,
+        "error_catch_rate": 0.0352
+      },
+      {
+        "threshold": 0.5,
+        "correct_id_reject_rate": 0.0012,
+        "error_catch_rate": 0.0229
+      },
+      {
+        "threshold": 0.55,
+        "correct_id_reject_rate": 0.0004,
+        "error_catch_rate": 0.0158
+      },
+      {
+        "threshold": 0.6,
+        "correct_id_reject_rate": 0.0002,
+        "error_catch_rate": 0.0123
+      }
+    ],
+    "proto_cosine_sweep": [
+      {
+        "threshold": 0.6483,
+        "correct_id_false_reject": 0.005,
+        "nonblank_ood_reject_rate": 0.4788
+      },
+      {
+        "threshold": 0.6658,
+        "correct_id_false_reject": 0.0101,
+        "nonblank_ood_reject_rate": 0.5275
+      },
+      {
+        "threshold": 0.6848,
+        "correct_id_false_reject": 0.015,
+        "nonblank_ood_reject_rate": 0.595
+      },
+      {
+        "threshold": 0.698,
+        "correct_id_false_reject": 0.0201,
+        "nonblank_ood_reject_rate": 0.6538
+      },
+      {
+        "threshold": 0.7091,
+        "correct_id_false_reject": 0.025,
+        "nonblank_ood_reject_rate": 0.7288
+      },
+      {
+        "threshold": 0.7197,
+        "correct_id_false_reject": 0.0301,
+        "nonblank_ood_reject_rate": 0.8013
+      }
+    ],
+    "logit_energy_sweep": [
+      {
+        "threshold": 4.6238,
+        "correct_id_false_reject": 0.005,
+        "nonblank_ood_reject_rate": 0.5275
+      },
+      {
+        "threshold": 5.2112,
+        "correct_id_false_reject": 0.0101,
+        "nonblank_ood_reject_rate": 0.6125
+      },
+      {
+        "threshold": 5.6546,
+        "correct_id_false_reject": 0.015,
+        "nonblank_ood_reject_rate": 0.6713
+      },
+      {
+        "threshold": 6.0261,
+        "correct_id_false_reject": 0.0201,
+        "nonblank_ood_reject_rate": 0.6987
+      },
+      {
+        "threshold": 6.2945,
+        "correct_id_false_reject": 0.025,
+        "nonblank_ood_reject_rate": 0.715
+      },
+      {
+        "threshold": 6.4566,
+        "correct_id_false_reject": 0.0301,
+        "nonblank_ood_reject_rate": 0.7525
+      }
+    ]
+  }
+}
