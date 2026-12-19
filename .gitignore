@@ -1,7 +1,4 @@
-# Restricted IAM-trained checkpoints (provisioned privately via secrets at runtime)
-artifacts/alphavision_crnn.pt
-artifacts/alphavision_crnn_v21.pt
-artifacts/alphavision_crnn_v22.pt
+# Intermediate stage-1 and optimizer resume checkpoints
 artifacts/*_stage1*.pt
 artifacts/*_resume*.pt
 
